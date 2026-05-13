@@ -1,0 +1,217 @@
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: #111;
+    padding: 18px 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 2px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ffffff;
+    color: #111;
+    border-radius: 6px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.container1 {
+    height: 100vh;
+    background: url("images/architect.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    position: relative;
+}
+
+.container1::before {
+    content: "BR Architects";
+    position: absolute;
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+    letter-spacing: 4px;
+}
+
+/* =========================
+   COMMON CONTAINER
+========================= */
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.heading {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   PROJECT SECTION
+========================= */
+
+.image-collection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.image-collection div {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.image-collection div:hover {
+    transform: translateY(-8px);
+}
+
+.image-collection span {
+    display: block;
+    background: #111;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.image-collection img {
+    width: 100%;
+    display: block;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.image-card-collection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.about-img-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.about-img-card:hover {
+    transform: translateY(-8px);
+}
+
+.about-img-card img {
+    width: 100%;
+}
+
+.about-image-card-designation {
+    color: gray;
+    margin: 10px;
+}
+
+.about-image-card-desc {
+    margin: 10px;
+    font-size: 15px;
+}
+
+.about-image-card-button {
+    width: 90%;
+    margin: 15px;
+    padding: 12px;
+    border: none;
+    background: #111;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about-image-card-button:hover {
+    background: #333;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.container4 input {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: #333;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 15px;
+    margin-top: 50px;
+}
