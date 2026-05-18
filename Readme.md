@@ -30,7 +30,7 @@ It is a simple static Architecture Website Template.
 - Download or clone the repository
 
 ```
-git clone https://github.com/Ayushparikh-code/Web-dev-mini-projects.git
+git clone https://github.com/Anurag Singh-code/Web-dev-mini-projects.git
 ```
 
 - Go to the directory
